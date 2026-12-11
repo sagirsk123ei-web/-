@@ -1,0 +1,6 @@
+{
+  "name": "Danzzy App Tracker",
+  "description": "Precision dark-mode Android app usage tracker backed by UsageStatsManager and permanent local Room history that survives app uninstalls, updates, and restarts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

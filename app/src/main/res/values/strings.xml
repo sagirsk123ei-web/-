@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Danzzy App Tracker</string>
+    <string name="brand_wordmark">DANZZY</string>
+    <string name="brand_subtitle">APP TRACKER</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_system">System</string>
+
+    <!-- Status Badges -->
+    <string name="status_live">LIVE</string>
+    <string name="status_locked">LOCKED</string>
+    <string name="status_syncing">SYNCING</string>
+    <string name="badge_installed">Installed</string>
+    <string name="badge_uninstalled">Uninstalled</string>
+    <string name="badge_system">System</string>
+    <string name="badge_user">User</string>
+    <string name="badge_hidden">Hidden</string>
+    <string name="badge_restricted">Restricted</string>
+    <string name="badge_reinstalled">Reinstalled</string>
+    <string name="badge_bucket_source">OS Daily Summary</string>
+
+    <!-- Actions & Accessibility -->
+    <string name="action_sync_now">Sync usage now</string>
+    <string name="action_open_settings">Open system settings</string>
+    <string name="action_grant_usage_access">Grant Usage Access</string>
+    <string name="action_recheck_access">Refresh &amp; Sync</string>
+    <string name="action_view_all_apps">View All Apps</string>
+    <string name="action_full_timeline">Full Timeline</string>
+    <string name="action_navigate_back">Navigate back</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_reset_filters">Reset Filters</string>
+    <string name="action_previous_day">Previous day</string>
+    <string name="action_next_day">Next day</string>
+    <string name="action_today">Today</string>
+    <string name="action_copy_package">Copy package name</string>
+    <string name="action_app_info">Android App Info</string>
+    <string name="action_export_csv">Export Usage CSV</string>
+    <string name="action_battery_settings">Open App Battery Settings</string>
+    <string name="action_confirm">Apply</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="cd_brand_emblem">Danzzy App Tracker emblem</string>
+    <string name="cd_permission_shield">On-device usage access privacy shield</string>
+    <string name="cd_hero_backdrop">Dark telemetry grid backdrop</string>
+
+    <!-- Dashboard -->
+    <string name="period_today">Today</string>
+    <string name="period_weekly">Weekly</string>
+    <string name="period_monthly">Monthly</string>
+    <string name="period_all_time">All Time</string>
+    <string name="dashboard_screen_time_today">Today\'s Screen Time</string>
+    <string name="dashboard_screen_time_weekly">Weekly Screen Time</string>
+    <string name="dashboard_screen_time_monthly">Monthly Screen Time</string>
+    <string name="kpi_weekly_total">Weekly Total</string>
+    <string name="kpi_today_total">Today Total</string>
+    <string name="kpi_app_opens">App Opens</string>
+    <string name="kpi_tracked_apps">Active Apps</string>
+    <string name="section_usage_telemetry">Usage Telemetry</string>
+    <string name="section_hourly_activity">Hourly Activity</string>
+    <string name="section_daily_breakdown">7-Day Breakdown</string>
+    <string name="section_monthly_trend">30-Day Trend</string>
+    <string name="section_most_used">Most Used</string>
+    <string name="section_least_used">Least Used</string>
+    <string name="section_today_timeline">Today\'s Timeline</string>
+    <string name="section_usage_ranking">App Usage Ranking</string>
+
+    <!-- Permission Banner -->
+    <string name="permission_title">Enable Android Usage Access</string>
+    <string name="permission_body">Danzzy reads real screen-time telemetry exclusively through Android\'s official UsageStatsManager and stores permanent history locally on your device.</string>
+    <string name="permission_step_1">1. Tap Grant Usage Access below to open Android Settings.</string>
+    <string name="permission_step_2">2. Select Danzzy App Tracker from the list.</string>
+    <string name="permission_step_3">3. Enable Permit usage access and return here.</string>
+
+    <!-- Apps Directory -->
+    <string name="apps_title">All Tracked Apps</string>
+    <string name="apps_search_hint">Search app name or package ID…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_installed">Installed</string>
+    <string name="filter_uninstalled">Uninstalled</string>
+    <string name="filter_user">User</string>
+    <string name="filter_system">System</string>
+    <string name="filter_hidden">Hidden</string>
+    <string name="filter_used_only">Used Only</string>
+    <string name="sort_highest">Highest Usage</string>
+    <string name="sort_lowest">Lowest Usage</string>
+    <string name="sort_opens">Most Opened</string>
+    <string name="sort_last_used">Last Used</string>
+    <string name="sort_name">Name A–Z</string>
+    <string name="sort_recent_install">Recently Detected</string>
+    <string name="apps_empty_title">No matching apps</string>
+    <string name="apps_empty_body">Try clearing your search query, switching the status filter, or expanding the date range.</string>
+
+    <!-- Timeline -->
+    <string name="timeline_title">Daily Timeline</string>
+    <string name="timeline_first_activity">First Active</string>
+    <string name="timeline_last_activity">Last Active</string>
+    <string name="timeline_sessions">Sessions</string>
+    <string name="timeline_empty_title">No sessions logged</string>
+    <string name="timeline_empty_no_perm">Grant Android Usage Access so Danzzy can capture foreground app sessions chronologically.</string>
+    <string name="timeline_empty_with_perm">No foreground activity sessions are stored for this date. Android retains raw event intervals for roughly 7–10 days unless captured earlier.</string>
+    <string name="timeline_bucket_notice">Earlier dates captured from Android\'s daily summary bucket include total foreground duration without per-minute session intervals.</string>
+
+    <!-- App Detail -->
+    <string name="detail_title">App Telemetry</string>
+    <string name="detail_uninstalled_notice">Uninstalled — metadata, cached icon, and complete usage history are permanently preserved in your local Room database. Reinstalling this exact package automatically reconnects its history.</string>
+    <string name="detail_restricted_notice">Android 11+ package visibility rules prevented reading full manifest info for this package. It was captured directly via UsageStatsManager using its package identifier.</string>
+    <string name="detail_hidden_notice">No launcher shortcut icon was advertised by this package. Danzzy discovered it through extended package visibility declarations or system usage telemetry.</string>
+    <string name="detail_first_used">First Used</string>
+    <string name="detail_last_used">Last Used</string>
+    <string name="detail_first_seen">First Detected</string>
+    <string name="detail_longest_session">Longest Session</string>
+    <string name="detail_daily_avg">Active-Day Avg</string>
+    <string name="detail_version">Version</string>
+    <string name="detail_14_day_chart">14-Day History</string>
+    <string name="detail_recent_sessions">Recorded Sessions</string>
+    <string name="detail_lifecycle_log">Install &amp; Uninstall History</string>
+
+    <!-- Settings & Limitations -->
+    <string name="settings_title">System &amp; Privacy</string>
+    <string name="settings_engine_section">Tracking Engine</string>
+    <string name="settings_preferences_section">Tracking &amp; Display</string>
+    <string name="settings_lifecycle_section">Recent App Lifecycle Events</string>
+    <string name="settings_limitations_section">Android Visibility &amp; Limitations</string>
+    <string name="settings_privacy_section">On-Device Privacy &amp; Export</string>
+    <string name="settings_privacy_body">All app inventories, cached PNG icons, session logs, and daily totals are stored strictly in a local Room SQLite database on this device. Nothing is transmitted to external servers.</string>
+    <string name="never_label">Never</string>
+    <string name="package_copied_toast">Package name copied</string>
+</resources>
